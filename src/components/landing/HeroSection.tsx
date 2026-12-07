@@ -23,7 +23,7 @@ export function HeroSection() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-primary-foreground/85 sm:text-lg md:text-xl">
-            Expert 1 on 1 guidance for junior golfers and their families navigating HBCU college golf recruiting.
+            Expert 1 on 1 guidance for junior golfers and their families navigating HBCU college golf recruiting. College Fairway Advisors is a recruiting advisor and consultant, not an agent.
           </p>
 
           <p className="mx-auto mt-8 max-w-3xl border-t border-primary-foreground/20 pt-6 text-sm leading-relaxed text-primary-foreground/80 sm:text-base">

@@ -15,17 +15,17 @@ const steps = [
   {
     title: 'Templates and Outreach Prep',
     description:
-      'We provide the templates, so your family does not have to guess what to say. You get a player resume template, email templates, and DM templates written in the player voice, plus a coach list and a simple follow up plan.',
+      'We provide the templates, so your family does not have to guess what to say. You get a player resume template, email templates, and DM templates written in the player voice, plus a coach list and a simple follow up plan. We also guide your family on exactly what details to include in each message.',
   },
   {
     title: 'Exposure to Specific Coaches',
     description:
-      'We help your family reach out directly to specific coaches at programs that fit your player, with personal outreach on your behalf, not a big database that never sends one email.',
+      "We introduce your player's profile and video to specific coaches at programs that fit, and we share your player's information with coaches who reach out to us about upcoming players. We are a recruiting advisor, not an agent. We do not negotiate scholarships or financial aid on your behalf. The coach's decision is always theirs.",
   },
   {
     title: 'Guidance Through Replies to Commitment',
     description:
-      'Recruiting is not just sending messages. It is knowing what to say when coaches respond. We guide your family through every reply, call, visit, and scholarship conversation, from the first message to the final decision, while your player stays focused on school and golf.',
+      'Recruiting is not just sending messages. It is knowing what to say when coaches respond. We guide your family through every reply, call, visit, and scholarship conversation, from the first message to the final decision, while your player stays focused on school and golf. We guide you on what to say and what to ask. We do not negotiate scholarships or financial aid on your behalf.',
   },
 ];
 

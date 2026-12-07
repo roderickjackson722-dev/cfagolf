@@ -31,6 +31,14 @@ const faqs = [
     question: 'Do you only help with HBCU golf?',
     answer: 'We can prepare your player for any college program. Our main focus is HBCU programs, where we have strong, direct relationships with coaches, and that focus helps us guide your player with real connections and clear next steps. That focus does not limit your player to HBCU programs only.',
   },
+  {
+    question: 'Does CFA contact coaches for my player?',
+    answer: "Yes. We introduce your player's profile and video to specific coaches at programs that fit, and we share your player's information when coaches ask us about upcoming players. We are a recruiting advisor, not an agent. We do not negotiate scholarships or financial aid on your behalf. The coach's decision is always theirs.",
+  },
+  {
+    question: 'Is CFA an agent?',
+    answer: 'No. College Fairway Advisors is a recruiting advisor and consultant. We guide your family through the recruiting process, help you prepare your profile and video, and introduce your player to coaches. We do not act as an agent, and we do not negotiate scholarships or financial aid on your behalf. Our fee is a flat $699, the same no matter where your player goes or whether they receive an offer.',
+  },
 ];
 
 export function FAQSection() {
