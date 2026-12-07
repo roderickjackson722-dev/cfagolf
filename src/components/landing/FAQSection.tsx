@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: 'Who talks to the coaches, you or us?',
-    answer: 'Your family talks to the coaches. Rod gives you templates written in your player voice and tells you who to contact, when to follow up, and what to send next. That way coaches hear from your player and your family, and Rod stays in the background guiding the plan.',
+    answer: "Both. We introduce your player's profile and video to specific coaches at programs that fit. From there, your family handles the conversations. Rod gives you templates written in your player voice and tells you who to contact, when to follow up, and what to send next. That way coaches hear directly from your player and your family, with Rod guiding the plan.",
   },
   {
     question: 'What happens when a coach replies?',
